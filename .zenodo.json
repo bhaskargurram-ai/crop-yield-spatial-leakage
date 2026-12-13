@@ -1,0 +1,8 @@
+{
+  "title": "crop-yield-spatial-leakage: code and results for 'Random splits reward geography, not agronomy'",
+  "description": "Code, results and literature-audit sheets for a controlled re-benchmark of spatial and temporal leakage in tabular crop-yield machine learning (USDA NASS county yields, Daymet/SSURGO, NASA POWER), with a twelve-item field-validation checklist.",
+  "upload_type": "software",
+  "creators": [{"name": "Gurram, Bhaskar", "affiliation": "Independent Researcher"}],
+  "license": "MIT",
+  "keywords": ["crop yield", "machine learning", "spatial cross-validation", "data leakage", "agriculture"]
+}
