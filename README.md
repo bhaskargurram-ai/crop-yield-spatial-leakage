@@ -1,5 +1,7 @@
 # crop-yield-spatial-leakage
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25144755.svg)](https://doi.org/10.5281/zenodo.25144755)
+
 Code, results and literature-audit sheets for:
 
 > Bhaskar Gurram. *Random splits reward geography, not agronomy: a controlled re-benchmark of spatial and temporal leakage in tabular crop-yield machine learning, with a field-validation checklist.* Manuscript submitted.
