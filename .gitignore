@@ -1,0 +1,5 @@
+data/raw/
+tables/CB.parquet
+results/*.parquet
+__pycache__/
+*.pyc

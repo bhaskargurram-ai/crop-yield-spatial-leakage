@@ -1,0 +1,16 @@
+\begin{table}[p]\centering\scriptsize\caption{Ranking stability: Kendall $\tau$ between the RMSE ranking of the six models under random CV and under each design, and the best model under each design.}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{@{}lccccc@{}}\toprule
+Design & CB corn & CB soybean & US corn & US soybean & US w. wheat \\\midrule
+County & 0.60 (Interpolator) & 0.73 (Interpolator) & 0.87 (Interpolator) & 0.87 (Interpolator) & 0.47 (Interpolator) \\
+Block 100 & 0.73 (LightGBM) & 0.87 (LightGBM) & 0.87 (Interpolator) & 0.87 (Interpolator) & 0.60 (Interpolator) \\
+Block 200 & 0.47 (LightGBM) & 0.73 (LightGBM) & 0.87 (Interpolator) & 0.87 (Interpolator) & 0.47 (Interpolator) \\
+Block 400 & 0.47 (LightGBM) & 0.60 (LightGBM) & 0.87 (Interpolator) & 0.87 (Interpolator) & 0.33 (LightGBM) \\
+Block 200+buf 50 & 0.47 (LightGBM) & 0.60 (LightGBM) & 0.87 (Interpolator) & 0.87 (Interpolator) & 0.33 (LightGBM) \\
+Block 200+buf 100 & 0.33 (LightGBM) & 0.60 (LightGBM) & 0.73 (Interpolator) & 0.60 (LightGBM) & 0.33 (LightGBM) \\
+Block 200+buf 200 & 0.20 (LightGBM) & 0.20 (LightGBM) & 0.47 (LightGBM) & 0.47 (LightGBM) & 0.33 (LightGBM) \\
+Leave-state & 0.33 (LightGBM) & 0.47 (LightGBM) & 0.60 (LightGBM) & 0.47 (LightGBM) & 0.33 (LightGBM) \\
+LOYO & 0.47 (LightGBM) & 0.20 (LightGBM) & 0.20 (Memoriser) & -0.20 (Memoriser) & 0.47 (Memoriser) \\
+Forward & 0.07 (LightGBM) & -0.07 (LightGBM) & -0.20 (Memoriser) & -0.20 (Memoriser) & 0.47 (Memoriser) \\
+Space--time & 0.20 (LightGBM) & 0.20 (LightGBM) & 0.33 (LightGBM) & 0.20 (LightGBM) & 0.07 (LightGBM) \\
+\midrule Best under random & LightGBM & LightGBM & Interpolator & Interpolator & Interpolator \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table}

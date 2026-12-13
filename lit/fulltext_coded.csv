@@ -1,0 +1,27 @@
+cite_key,doi,fulltext_code,coords_or_lag,note
+Zha24b,10.1038/s41598-024-67109-3,A,,random 70/30; LOYO reported separately
+Lin26b,10.3390/agriculture16232655,B,,chronological 2005-19 train / 2020-24 test
+Ren23,10.3390/plants12030446,E,,9:1 split unspecified; simulated data
+Jos21,10.3390/agronomy11102068,E,,70/30 unspecified
+Mai21,10.3390/agronomy11112344,A,,arbitrary 80/20 over records
+Enn24,10.1371/journal.pone.0315493,E,coords,5-fold for tuning; headline split unspecified; lat/lon predictors
+Har23,10.3390/agriculture13030661,E,,set A/B assignment unspecified
+Mim20,10.1038/s41598-020-60366-y,A,,10-fold over environments
+Li26f,10.3390/rs18010181,B,lagged yield,chronological; 3-yr lagged yields as predictors
+Men21,10.3390/rs13183760,A,,5-fold CV headline; odd/even year check separate
+Hir24,10.1038/s41598-024-80288-3,A,,80/20 + 10-fold over samples
+Pen23,10.3390/agronomy13071892,E,,80/20 unspecified
+Nie22,10.3390/agriculture12122089,B,,2016-18 train / 2021 test
+Dad20,10.3390/rs12213471,A,,random county-year assignment
+Liu24,10.3390/agronomy14040839,A,,10-fold over records
+Di22,10.3390/agronomy12123194,E,,8:2 unspecified
+Mia24,10.3390/rs16132417,B,,held-out year 2010 (random 7:3 within 2000-09)
+Sha19,10.1088/1748-9326/ab5268,B,,train 1983-2012 / test 2013-16
+Han20,10.3390/rs12020236,B,,train 2001-13 / test 2014
+Liu25c,10.1080/15481603.2025.2569964,B,coords,chronological; lon/lat predictors
+Zha19,10.3390/rs12010021,A,,random 70/30 per AEZ
+Yas25,10.3390/agronomy15030654,B,,year-based but earlier years as test (backward)
+Bog23,10.3390/agriculture13040813,A,,random 80/20 within each year
+Kha19b,10.3389/fpls.2019.00621,E,,validation = part of 2016 records; random assignment not stated
+Sha20,10.3389/fpls.2020.01120,B,,2016-18 held out; walk-forward tuning
+Zha26h,10.3390/agriculture16040423,A,,8:2 stratified + 5-fold
