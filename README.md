@@ -4,7 +4,7 @@
 
 Code, results and literature-audit sheets for:
 
-> Bhaskar Gurram. *Random splits reward geography, not agronomy: a controlled re-benchmark of spatial and temporal leakage in tabular crop-yield machine learning, with a field-validation checklist.* Manuscript submitted.
+> Bhaskar Gurram. *Random splits reward geography, not agronomy: a controlled benchmark of spatial and temporal leakage in crop-yield machine learning.* Manuscript submitted.
 
 The study keeps the data, predictors, preprocessing, hyper-parameters and seeds fixed. Only the rule that splits county-years into training and test sets changes, across twelve designs. It then measures how much each design inflates reported skill. Everything runs on a CPU: about four hours on 4 cores for the full benchmark.
 
